@@ -1,0 +1,7 @@
+{
+  "uuid": "ram-percent@local",
+  "name": "RAM Percent",
+  "description": "Shows memory pressure in the top bar. 100% = real RAM exhausted (zram counted, since it lives compressed in RAM). Above 100% = disk swap in use.",
+  "shell-version": ["42", "43", "44"],
+  "url": "https://github.com/antico5/ram-indicator"
+}

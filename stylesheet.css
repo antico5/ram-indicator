@@ -1,0 +1,12 @@
+.ram-percent-label {
+    padding: 0 4px;
+    font-weight: bold;
+}
+
+.ram-percent-warn {
+    color: #ffa348;
+}
+
+.ram-percent-crit {
+    color: #f66151;
+}
